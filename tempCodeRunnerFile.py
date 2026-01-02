@@ -1,0 +1,2 @@
+
+        cv2.FONT_HERSHEY_SIMPLEX,
